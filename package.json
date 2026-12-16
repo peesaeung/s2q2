@@ -28,7 +28,7 @@
     "@angular/cli": "~22.3.1",
     "@angular/compiler-cli": "~22.3.3",
     "@types/jasmine": "~7.0.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "codelyzer": "^6.0.0",
     "jasmine-core": "~7.0.2",
     "jasmine-spec-reporter": "~7.0.0",
